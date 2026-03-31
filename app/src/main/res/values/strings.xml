@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Maket_TableLayout_Savitsin</string>
+    <string name="log">Логин</string>
+    <string name="mail">Email</string>
+    <string name="vvod">Отправить</string>
+
+</resources>
